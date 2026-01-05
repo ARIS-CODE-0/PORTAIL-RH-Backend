@@ -1,0 +1,16 @@
+{
+  "name": "portail_rh_backend",
+  "version": "1.0.0",
+  "description": "Application pour gérer la demande de congés et les absences en entreprises",
+  "license": "ISC",
+  "author": "Informatique pour tous",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node ."
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
